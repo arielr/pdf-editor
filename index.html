@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online PDF Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Online PDF Editor</h1>
+    <div id="pdf-editor-container">
+        <div id="controls">
+            <input type="file" id="file-input" accept=".pdf">
+        </div>
+        <div id="toolbar">
+            <select id="font-family-select">
+                <option value="Helvetica">Helvetica</option>
+                <option value="Times-Roman">Times New Roman</option>
+                <option value="Courier">Courier</option>
+            </select>
+            <input type="number" id="font-size-input" value="12" min="1">
+            <input type="color" id="font-color-input" value="#000000">
+            <button id="download-btn">Download Modified PDF</button>
+        </div>
+        <div id="pdf-viewer"></div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

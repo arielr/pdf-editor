@@ -1,0 +1,91 @@
+body {
+    font-family: sans-serif;
+    margin: 2em;
+}
+
+#pdf-editor-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+#controls, #toolbar {
+    display: flex;
+    gap: 1em;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#toolbar select, #toolbar input {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+#pdf-viewer {
+    border: 1px solid black;
+    padding: 1em;
+    min-height: 80vh;
+    position: relative;
+}
+
+.page-container {
+    position: relative;
+    margin-bottom: 1em;
+}
+
+.page-container canvas {
+    border: 1px solid lightgray;
+}
+
+.text-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+    line-height: 1.0;
+}
+
+.text-item {
+    position: absolute;
+    white-space: pre;
+    cursor: text;
+    transform-origin: 0% 0%;
+    border: 1px solid rgba(0, 0, 255, 0.3); /* For debugging */
+}
+
+.text-item:focus, .text-item.selected {
+    border: 2px solid blue;
+    outline: none;
+}
+
+.editable-text {
+    position: absolute;
+    border: 1px dashed blue;
+    background-color: rgba(255, 255, 0, 0.2);
+    cursor: move;
+    white-space: pre-wrap;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    padding: 0;
+    margin: 0;
+}
+
+.resizer {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: blue;
+    border: 1px solid white;
+}
+
+.resizer.bottom-right {
+    bottom: -5px;
+    right: -5px;
+    cursor: nwse-resize;
+}
